@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mémo appel CAF</title>
+<meta name="claude:search" content="Aide-mémoire d’appel à la CAF sur un trop-perçu : ouverture, chronologie, questions-réponses, questions à poser, pièces et prise de notes.">
+<style>
+:root{--bg:#eef2f6;--card:#fff;--ink:#14263a;--mut:#566779;--acc:#1d5fa8;--warn:#fff1cc;--line:#d3dde7;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1a26;--card:#182636;--ink:#e8eef5;--mut:#a3b4c6;--acc:#7db8f5;--warn:#453a15;--line:#2b3d52;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f1a26;--card:#182636;--ink:#e8eef5;--mut:#a3b4c6;--acc:#7db8f5;--warn:#453a15;--line:#2b3d52;color-scheme:dark}
+*{box-sizing:inherit}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+main{max-width:46rem;margin:auto;padding:1rem}h1{font-size:1.5rem;margin:.3rem 0}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);display:flex;gap:.4rem;overflow-x:auto;padding:.6rem 0}
+button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:2rem;padding:.4rem .9rem;white-space:nowrap}
+button[aria-pressed=true]{background:var(--acc);color:var(--bg)}
+section{display:none}section.on{display:block}
+details,.b{background:var(--card);border:1px solid var(--line);border-radius:.6rem;padding:.7rem .9rem;margin:.6rem 0}
+summary{font-weight:600;cursor:pointer}.w{background:var(--warn)}
+input[type=search],textarea{width:100%;font:inherit;padding:.6rem;border-radius:.6rem;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+label{display:block;margin:.5rem 0}small{color:var(--mut)}
+</style></head><body><main>
+<h1>Appel CAF : trop-perçus</h1>
+<small>Réf. MAT 2381725, mise à jour du 30 décembre à 14 h 31</small>
+<nav id="n"></nav>
+
+<section data-t="Appel">
+<div class="b"><b>À dire en premier</b><p>« Bonjour, je vous appelle suite à la mise à jour de notre dossier validée le 30 décembre à 14 h 31, sous la référence MAT 2381725. Trois trop-perçus sont apparus en même temps pour un total brut de 3 016,59 €. Je veux régler ça de bonne foi. Je vous demande de vérifier la date de début de vie commune, qui est pour nous le 7 septembre 2026, et la date de reprise d’activité d’Anastasia, puis de me donner le montant net après recalcul. »</p></div>
+<div class="b w"><b>Avant d’appeler</b><br>Anastasia doit être à côté de vous : la CAF peut refuser de parler de son dossier sans son accord. Donnez un numéro de Sécurité sociale seulement si on vous le demande.</div>
+<div class="b"><b>Les montants</b><br>Vous, Prime d’activité (mars à déc. 2026) : 1 204,65 €<br>Vous, APL (oct. à déc.) : 348,00 €<br>Anastasia, ancien dossier, Prime d’activité (avr. à déc.) : 1 463,94 €<br><b>Total brut : 3 016,59 €</b><p>Prévu le 5 janvier 2027 : 433,21 € (94,77 + 116,00 + 222,44). S’ils sont retenus : 2 583,38 € avant recalcul.</p></div>
+</section>
+
+<section data-t="Dates">
+<div class="b"><b>Févr. à août 2025</b><br>Anastasia travaille et habite chez son père à Cadillac.</div>
+<div class="b"><b>18 sept. 2025 au 24 avril 2026</b><br>Formation Léo Lagrange à Créon, jeudi et vendredi, 120 à 140 € par mois.</div>
+<div class="b"><b>Mars 2026 : reprise à l’hôtel</b><br>Travail les 1er, 2 et 3 mars, puis quelques jours d’essai, puis début du travail le 16 mars. Reprise à indiquer : 1er mars 2026 (à confirmer par la fiche de paie), à la place du 1er octobre 2025.</div>
+<div class="b"><b>24 avril 2026</b><br>Fin définitive de la formation. CDI ensuite, date exacte : ____</div>
+<div class="b"><b>Avril au 6 sept. 2026</b><br>Hébergée par son père à Bordeaux. Jour exact du déménagement à relever : ____</div>
+<div class="b"><b>7 septembre 2026</b><br>Emménagement ensemble à Mérignac (Technowest, 514 € + 30 € de parking).</div>
+<div class="b"><b>France Travail</b><br>Demande le 1er nov., indemnisation au 1er déc. 2026, 33,60 € reçus le 2 déc., ARE 32,35 € net par jour, 277 jours restants au 30 nov., aucun trop-perçu.</div>
+</section>
+
+<section data-t="Réponses">
+<input type="search" id="q" placeholder="Chercher : adresse, bail, paie…" aria-label="Chercher une réponse">
+<div class="b w">Ne dites que ce qui est exact et prouvable. Si vous ne savez pas : « Je vérifie et je vous l’envoie par écrit. »</div>
+<div id="qa"></div>
+</section>
+
+<section data-t="Mes questions" id="mq"></section>
+
+<section data-t="Pièces" id="pc"></section>
+
+<section data-t="Après">
+<div class="b"><b>Délais</b><p><b>Contester</b> (la dette ou les dates sont fausses) : écrire à la commission de recours amiable (CRA) dans les 2 mois suivant la notification. Un appel téléphonique ne remplace pas cet écrit.</p><p><b>Remise de dette</b> : elle concerne une somme que vous reconnaissez devoir. Contestez d’abord ce qui est faux.</p><p>Pour la Prime d’activité, la réclamation ou la demande de remise suspend la récupération (art. L845-3). Faites confirmer aussi pour l’APL.</p></div>
+<label>Notes de l’appel (heure, nom du conseiller, réponses)<textarea id="t" rows="10"></textarea></label>
+<small>Notes gardées sur cet appareil seulement, si le navigateur le permet.</small>
+</section>
+
+<section data-t="À vérifier">
+<div class="b w"><b>Date du concubinage</b><br>Ne demandez pas le 25 février 2025 à la place du 28 : cela confirmerait une vie commune début 2025, alors que vous la situez au 7 septembre 2026.</div>
+<div class="b w"><b>Présence chez vous</b><br>« Jeudi et vendredi » et « parfois une semaine » seront examinés. Sachez dire quand et à quelle fréquence, sans minimiser.</div>
+<div class="b w"><b>Dates des contrats</b><br>Vérifiez sur les contrats et fiches de paie : les 1er au 3 mars (contrat, essai ou extra ?), les jours d’essai (payés et déclarés ?), le 16 mars, et la date du CDI.</div>
+<div class="b w"><b>France Travail</b><br>33,60 € le 2 décembre pour une indemnisation démarrée le 1er, à 32,35 € par jour : vérifiez à quoi correspond ce paiement.</div>
+<div class="b w"><b>Bulletins de paie</b><br>Vérifiez les ressources déclarées de septembre 2025 à février 2026, formation comprise.</div>
+</section>
+</main>
+<script>
+const $=i=>document.getElementById(i);
+const QA=[
+["Pourquoi l’adresse de Saint-Caprais partout dès l’automne 2025 ?","C’était uniquement une adresse postale pour sécuriser son courrier et suivre ses cours : à Cadillac, la boîte postale posait problème et le courrier n’arrivait qu’une fois sur deux voire quasiment pas, et à Bordeaux depuis avril les boîtes aux lettres sont souvent volées, dégradées ou manquantes ; pendant la formation à Créon, elle ne passait à Saint-Caprais-de-Bordeaux que les jeudi et vendredi."],
+["Pourquoi l’adresse de mon père reste-t-elle mentionnée alors qu’elle travaillait et vivait chez son père ?","Son courrier administratif, on le gardait toujours chez mon père. À Cadillac, elle ne recevait pas bien son courrier, et à Bordeaux, les boîtes aux lettres sont manquantes ou dégradées et le contenu est volé. C’était pour son courrier : elle habitait chez son père."],
+["Pourquoi cette adresse sur la demande de Prime d’activité ?","Elle était déjà sur son dossier pour recevoir le courrier ; on ne connaissait pas la différence entre adresse postale et résidence principale, ni qu’une adresse chez un proche ne remplace pas une domiciliation officielle comme un CCAS. Elle l’a laissée par peur de rater des courriers importants, sans aucune intention de frauder."],
+["Dormait-elle souvent chez vous avant septembre 2026 ?","Comme tout couple qui ne vit pas encore ensemble, elle venait les jeudi et vendredi pendant ses cours, et il est déjà arrivé qu’elle reste quelques jours, parfois une semaine à l’occasion, mais jamais en continu ; nous n’avions ni logement commun ni charges de logement partagées avant le 7 septembre 2026."],
+["Elle n’est pas sur le bail du studio de son père ?","Son père a un bail vide classique et ne touche aucune aide CAF, donc il a le droit d’héberger gratuitement sa fille majeure en dépannage familial sans l’ajouter au contrat ; je vous envoie son attestation couvrant Cadillac puis Bordeaux jusqu’au 6 septembre 2026 avec sa pièce d’identité, son justificatif de domicile à Bordeaux et la preuve du déménagement d’avril, plus l’attestation de mon père, les bulletins d’août 2025 et le planning jeudi-vendredi de Léo Lagrange."],
+["Aucun bulletin de paie de sept. 2025 au début du CDD ?","Il n’y a rien de caché, elle ne travaillait pas pendant sa formation rémunérée 120 à 140 € par mois."],
+["Quand a-t-elle repris le travail ? (CDD, CDI et formation)","De septembre 2025 jusqu’au début de son CDD, elle ne travaillait pas : elle suivait une formation linguistique Léo Lagrange à Créon, uniquement le jeudi et le vendredi, rémunérée entre 120 et 140 € par mois, et ni elle ni moi ne touchions de Prime d’activité à cette période. Elle a d’abord travaillé à l’hôtel les 1er, 2 et 3 mars 2026, puis quelques jours en essai, et elle a commencé à travailler le 16 mars, avant de quitter définitivement la formation le 24 avril 2026 lorsque le contrat s’est stabilisé pour déboucher ensuite sur un CDI le [date du CDI]. C’est donc le 1er mars 2026 qu’il faut retenir pour corriger la mention « Activité salariée depuis le 1er octobre 2025 »."],
+["Impôts ou Mission Locale ?","Nous mettons aussi à jour son adresse réelle sur impots.gouv.fr pour aligner les dossiers, et la date du 25 ou 28 février 2025 ne correspondait pas à une vie commune."],
+["La mise à jour vient du bailleur, ou l’adresse déclarée fait foi","Je comprends que l’adresse postale pose question sur le papier, mais je vous demande d’examiner nos justificatifs réels avant de figer la date — sinon, indiquez-moi par quelle voie déposer un réexamen écrit pour la période de mars à août 2026."],
+["Pourquoi l’ancien dossier n’a pas été arrêté plus tôt ?","Il apparaît déjà clôturé à fin mars 2026 sur son espace, donc nous pensions que vos services avaient regroupé les dossiers et nous ne comprenions pas pourquoi les versements continuaient ; dès que les trop-perçus sont apparus, nous avons appelé."],
+["Même si la CAF s’est trompée, il faut rembourser","Je connais le principe et je ne refuse pas de régulariser ce qui serait réellement dû, mais je veux d’abord le montant net exact après recalcul de nos droits en couple. Ensuite, vu notre bonne foi, le versement maintenu jusqu’en décembre sur un dossier clôturé fin mars 2026 et nos revenus modestes (ARE et petit CDI), je déposerai une demande écrite de remise gracieuse totale ou partielle, ou à défaut un échéancier adapté à notre budget."]];
+for(const[a,b]of QA){const d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('p');s.textContent=a;p.textContent=b;d.append(s,p);$('qa').append(d)}
+$('q').oninput=e=>{const v=e.target.value.toLowerCase();for(const d of $('qa').children)d.hidden=!d.textContent.toLowerCase().includes(v)};
+function liste(id,items){items.forEach((x,i)=>{const l=document.createElement('label'),c=document.createElement('input'),k=id+i;l.className='b';c.type='checkbox';try{c.checked=localStorage[k]=='1'}catch(e){}c.onchange=()=>{try{localStorage[k]=c.checked?'1':'0'}catch(e){}};l.append(c,' '+x);$(id).append(l)})}
+liste('mq',["Les 3 016,59 € sont-ils une annulation brute provisoire avant recalcul en couple, ou le montant définitif ?","Les 433,21 € prévus le 5 janvier 2027 (94,77 € Prime d’activité pour moi, 116,00 € APL à Technowest, 222,44 € sur le Revolut d’Anastasia) seront-ils versés, ou bloqués et déduits (brut ramené à 2 583,38 €) ?","Pouvez-vous envoyer le décompte mensuel de chaque dette (PDF bloqué sur l’ancien dossier) et vérifier que les 348,00 € d’APL ne seront pas réclamés à la fois à moi et à Technowest ?","Par quel onglet déposer mes pièces ? Le réexamen suspend-il les retenues ? Quel effet a le versement France Travail de 33,60 € sur la date de chômage et l’APL attendue dès février 2027 ?","Quelle procédure et quelles pièces pour une remise gracieuse ou un échéancier s’il reste un solde ?"]);
+liste('pc',["Attestation du père d’Anastasia (Cadillac puis Bordeaux, jusqu’au 6 sept. 2026)","Sa pièce d’identité","Son justificatif de domicile à Bordeaux","Preuve du déménagement d’avril 2026","Attestation de mon père","Bulletins de paie jusqu’à août 2025","Contrat du 1er CDD à l’hôtel et premier bulletin de paie","Contrat CDI","Attestation de fin de formation (24 avril 2026)","Planning Léo Lagrange (jeudi et vendredi)","Bail ou première facture avec la date exacte","Bail ou contrat Technowest du 7 septembre 2026","Notifications des trois trop-perçus"]);
+try{$('t').value=localStorage.notes||''}catch(e){}
+$('t').oninput=e=>{try{localStorage.notes=e.target.value}catch(x){}};
+const S=[...document.querySelectorAll('section')];
+S.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s.dataset.t;b.onclick=()=>{S.forEach((x,j)=>{x.classList.toggle('on',i==j);$('n').children[j].setAttribute('aria-pressed',i==j)})};$('n').append(b)});
+$('n').firstChild.click();
+</script></body></html>
